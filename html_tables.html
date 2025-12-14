@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Tables</title>
+
+	<style>
+		table,tr,td,th
+		{
+			border: 2px solid black;
+			border-collapse: collapse;
+		}
+
+		th, td
+		{
+			padding: 8px;
+		}
+
+		.padding td, .padding th
+		{
+			padding: 30px;
+		}
+
+		.hover tr:hover,
+		.seven td:hover
+		{
+			background-color: yellow;
+		}
+
+		.seven th
+		{
+			background-color: darkolivegreen;
+			color: whitesmoke;
+		}
+
+		.seven tr:nth-child(even)
+		{
+			background-color: lightseagreen;
+		}
+
+		.seven tr:nth-child(odd)
+		{
+			background-color: mediumseagreen;
+		}
+
+		.eight td:nth-child(odd)
+		{
+			background-color: lightblue;
+		}
+
+		.eight th
+		{
+			background-color: darkblue;
+			color: white;
+		}
+
+		.eight td:nth-child(even)
+		{
+			background-color: skyblue;
+		}
+
+	</style>
+
+</head>
+<body>
+
+	<h1>HTML Table</h1>
+
+	<h2>1)</h2>
+	<table style="width:100%; text-align: center;">
+		<caption>List of students</caption>
+		<tr>
+			<th>Name</th>
+			<th>Phone No.</th>
+			<th>Email</th>
+			<th>Course</th>
+		</tr>
+
+		<tr>
+			<td>Nora Ishak</td>
+			<td>0190990880</td>
+			<td>nora_ishak@gmail.com</td>
+			<td>IM110</td>
+		</tr>
+
+		<tr>
+			<td>Azmeer Ali</td>
+			<td>0112008800 </td>
+			<td>azmeer_ali@yahoo.com</td>
+			<td>IM110</td>
+		</tr>
+
+		<tr>
+			<td>Arizan Abdullah</td>
+			<td>0177779009 </td>
+			<td>arizan@gmail.com</td>
+			<td>IM245</td>
+		</tr>
+
+		<tr>
+			<td>Zainab Esah</td>
+			<td>0198880099</td>
+			<td>z_esah@yahoo.com</td>
+			<td>CS110</td>
+		</tr>
+	</table>
+
+	<h2>2)</h2>
+		<table style="width: 100%">
+			<caption>List of images</caption>
+			<tr>
+				<th>Image</th>
+				<th>Description</th>
+			</tr>
+
+			<tr>
+				<td><img src="images/meow.jpeg" style="width:100px; height: 100px;"></td>
+				<td> an image of two cats in a minecraft game. The black cat feel blue because his friend is dead</td>
+			</tr>
+
+			<tr>
+				<td><img src="images/my_batman.jpeg" style="width:100px; height:100px"></td>
+				<td> an image of a batman in tuxido in front of a door and give you a bunch of roses</td>
+			</tr>
+		</table>
+
+	<h2>3)</h2>
+		<table style="width:100%; text-align:center;">
+			<caption>Rowspan</caption>
+			<tr>
+				<th>Tea</th>
+				<th>Item</th>
+				<th>Price</th>
+				<th>Description</th>
+			</tr>
+
+			<tr>
+				<td rowspan="3">Black Teas</td>
+				<td>A01</td>
+				<td>RM23.00/box </td>
+				<td>Darkjeeling</td>
+			</tr>
+
+			<tr>
+				<td>A02</td>
+				<td>RM25.00/box</td>
+				<td>Breakfast Tea</td>
+			</tr>
+
+			<tr>
+				<td>A03</td>
+				<td>RM19.90/box</td>
+				<td>Earl Grey</td>
+			</tr>
+
+			<tr>
+				<td>White Teas</td>
+				<td>B01</td>
+				<td>RM29.90/box</td>
+				<td>White Tip</td>
+			</tr>
+		</table>
+
+	<h2>4)</h2>
+		<table style="width: 50%;margin: 0 auto; text-align: center;">
+			<caption>Colspan</caption>
+			<tr>
+				<th colspan="2">Name</th>
+				<th>Age</th>
+			</tr>
+
+			<tr>
+				<td>Jackson</td>
+				<td>Jeffrey</td>
+				<td>32</td>
+			</tr>
+
+			<tr>
+				<td>Mark</td>
+				<td>Matthew</td>
+				<td>28</td>
+			</tr>
+
+			<tr>
+				<td>Jayjay</td>
+				<td>Johnson Johnson</td>
+				<td>27</td>
+			</tr>
+		</table>
+
+
+
+	<h2>5)</h2>
+		<table style="width:60%; text-align:center; margin: 0 auto;" class="padding">
+			<caption>Padding</caption>
+			<tr>
+				<th>No.</th>
+				<th>Fruit Name</th>
+				<th>Quantity</th>
+			</tr>
+
+			<tr>
+				<td>1</td>
+				<td>Grape</td>
+				<td>23 Box</td>
+			</tr>
+
+			<tr>
+				<td>2</td>
+				<td>Pineapple</td>
+				<td>20 Box</td>
+			</tr>
+
+			<tr>
+				<td>3</td>
+				<td>Mango</td>
+				<td>30 Box</td>
+			</tr>
+		</table>
+
+	<h2>6)</h2>
+		<table class="hover" style="width:50%; margin: 0 auto; text-align: center;">
+			<caption>Hover</caption>
+			<tr>
+				<th>Name</th>
+				<th>Phone no.</th>
+				<th>Email</th>
+				<th>Course</th>
+			</tr>
+
+			<tr>
+				<td>Nora Ishak</td>
+				<td>0190990880</td>
+				<td>nora_ishak@gmail.com</td>
+				<td>IM110</td>
+			</tr>
+
+			<tr>
+				<td>Azmeer Ali</td>
+				<td>0112008800 </td>
+				<td>azmeer_ali@yahoo.com</td>
+				<td>IM110</td>
+			</tr>
+
+			<tr>
+				<td>Arizan Abdullah</td>
+				<td>0177779009 </td>
+				<td>arizan@gmail.com</td>
+				<td>IM245</td>
+			</tr>
+
+			<tr>
+				<td>Zainab Esah</td>
+				<td>0198880099</td>
+				<td>z_esah@yahoo.com</td>
+				<td>CS110</td>
+			</tr>
+		</table>
+
+	<h2>7)</h2>
+		<table class="seven" style="width:50%; margin: 0 auto; text-align: center;">
+			<caption>Table colour</caption>
+			<tr>
+				<th>Name</th>
+				<th>Phone no.</th>
+				<th>Email</th>
+				<th>Course</th>
+			</tr>
+
+			<tr>
+				<td>Nora Ishak</td>
+				<td>0190990880</td>
+				<td>nora_ishak@gmail.com</td>
+				<td>IM110</td>
+			</tr>
+
+			<tr>
+				<td>Azmeer Ali</td>
+				<td>0112008800 </td>
+				<td>azmeer_ali@yahoo.com</td>
+				<td>IM110</td>
+			</tr>
+
+			<tr>
+				<td>Arizan Abdullah</td>
+				<td>0177779009 </td>
+				<td>arizan@gmail.com</td>
+				<td>IM245</td>
+			</tr>
+
+			<tr>
+				<td>Zainab Esah</td>
+				<td>0198880099</td>
+				<td>z_esah@yahoo.com</td>
+				<td>CS110</td>
+			</tr>
+		</table>
+
+	<h2>8)</h2>
+		<table class="eight" style="width:50%; margin: 0 auto; text-align: center;">
+			<caption>Table colour</caption>
+			<tr>
+				<th>Name</th>
+				<th>Phone no.</th>
+				<th>Email</th>
+				<th>Course</th>
+			</tr>
+
+			<tr>
+				<td>Nora Ishak</td>
+				<td>0190990880</td>
+				<td>nora_ishak@gmail.com</td>
+				<td>IM110</td>
+			</tr>
+
+			<tr>
+				<td>Azmeer Ali</td>
+				<td>0112008800 </td>
+				<td>azmeer_ali@yahoo.com</td>
+				<td>IM110</td>
+			</tr>
+
+			<tr>
+				<td>Arizan Abdullah</td>
+				<td>0177779009 </td>
+				<td>arizan@gmail.com</td>
+				<td>IM245</td>
+			</tr>
+
+			<tr>
+				<td>Zainab Esah</td>
+				<td>0198880099</td>
+				<td>z_esah@yahoo.com</td>
+				<td>CS110</td>
+			</tr>
+		</table>
+
+
+</body>
+</html>

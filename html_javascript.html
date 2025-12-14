@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML JAVASCRIPT</title>
+</head>
+<body>
+
+	<center><iframe src="https://free.timeanddate.com/clock/ia6sk5mt/n122/tlmy40/fn17/fs18/fcfff/tc009/ftb/bas5/bac09f/pd3/th2/ta1" frameborder="0" width="189" height="34"></iframe>
+</center>
+
+	<center><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16102.38505621563!2d101.59672689734299!3d3.0692108005035665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc4c88dded3125%3A0xdb654cc77af0cdbc!2sSunway%20Lagoon!5e1!3m2!1sen!2smy!4v1765072422105!5m2!1sen!2smy" width="600" height="450" style="border:4px solid black;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></center>
+
+	<h2>JAVASCRIPT, CHANGE THE CONTENT</h2>
+		<p id="soalan">Nak tau tak?</p>
+			
+			<button type="button" onclick='document.getElementById("soalan").innerHTML="Ayaa sayang awak hihihi maluuuuu"'>Tekan sini untuk jawapan</button>
+
+	<h2>JAVASCRIPT, CHANGE STYLE</h2>
+		<p id="style1" >EH, KAU TAU TAK 'B' TU APA??</p>
+			<script>
+				function myStyle()
+				{
+					document.getElementById("style1").style.fontSize="30px";
+					document.getElementById("style1").style.color="darkblue";
+					document.getElementById("style1").style.backgroundColor="lightsteelblue";
+					document.getElementById("style1").style.fontFamily="Poppins";
+				}
+			</script>
+			<button type="button" onclick="myStyle()">~ Click me ~</button>
+
+
+	<h2>JAVASCRIPT DO IMAGE MANIPULATION</h2>
+
+	<script>
+		function hadiah(a)
+			{
+				var gift;
+				if (a==1) 
+				{
+					gift="images/box.jpeg"
+				}
+				else
+				{
+					gift="images/my_batman.jpeg"
+				}
+				document.getElementById('picture').src=gift;
+			}
+	</script>
+		<img src="images/box.jpeg" width="300" id="picture">
+
+		<p> 
+			<button type="button" onclick="hadiah(1)">Open</button>
+			<button type="button" onclick="hadiah(2)">Suprise !!!!</button>
+		</p>
+
+	<h2> ALERT BOX @ POPUP WINDOW </h2>
+		<script>
+			{
+				alert("Assalamualaikum \n hii wadap wadap welcome to my page do \n enjoyyy")
+			}
+		</script>
+
+	<h2>TIME AND DATE</h2>
+
+
+
+</body>
+</html>
